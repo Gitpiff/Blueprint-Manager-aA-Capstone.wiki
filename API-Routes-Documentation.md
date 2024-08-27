@@ -1,9 +1,3 @@
-# Blueprint Manager
-
-### Render Link
-
-[Blueprint Manager](https://blueprint-manager-aa-capstone.onrender.com/)
-
 ## USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
