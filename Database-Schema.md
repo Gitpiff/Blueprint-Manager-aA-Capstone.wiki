@@ -1,1 +1,1 @@
-![](https://dbdiagram.io/d/66cbc30d3f611e76e96f8de8)
+<img width="1076" alt="Screenshot 2024-08-27 at 21 58 47" src="https://github.com/user-attachments/assets/dd28fb00-6ac9-4df3-a050-23807175777a">
