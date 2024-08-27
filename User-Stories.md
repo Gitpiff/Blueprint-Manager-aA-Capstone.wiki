@@ -1,4 +1,3 @@
-# BASIC FUNCTIONALITY
 
 ## User
 Since the Data we are handling contaings sensitive information -Client's Name, budget- the user can only see his/her own projects, in order to interact with the site the user needs to be logged in.
