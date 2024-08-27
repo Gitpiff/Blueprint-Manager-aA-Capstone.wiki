@@ -4,9 +4,6 @@
 
 [Blueprint Manager](https://blueprint-manager-aa-capstone.onrender.com/)
 
-## DB Diagram
-![database schema design here!](/dbDiagram.png)
-
 ## USER AUTHENTICATION/AUTHORIZATION
 
 ### All endpoints that require authentication
