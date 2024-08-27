@@ -57,5 +57,45 @@ The user can edit the images, for example uf by accident an image belonging to p
 The User can click the delete button in the image, on click a Delete confirmation modal should appear, if user confirms deletion the image will be removed from the project.
 
 
+## Employees
+Each Project will have employees asignated specifically to one project, in the Project Details Page at the bottom of the page under the project's description there will be a set of employee cards displaying the following information of each employee: 
+* firstName
+* lastName
+* jobTitle
+* hireDate
+* contactNumber
+* email
+* salary
+* picture
+      
+## Add
+User will be able to add Employees by clicking the -Add Employee- button in the Project Details Page.
+On Click there will be a Modal requesting the following information:
+* firstName
+* lastName
+* jobTitle
+* hireDate
+* contactNumber
+* email
+* salary
+* picture
+
+
+## Edit
+When hovering the Employee card, the User will have the option of editing the selected Employee by clicking the pencil icon in the Employee card, once that heppens a Modal will display a from with the following prepopulated data:
+* firstName
+* lastName
+* jobTitle
+* hireDate
+* contactNumber
+* email
+* salary
+* picture
+* projectId
+
+If an employee needs to be reassigned to another project, the User has the option of typing the new projectId and the employee will be reassigned.
+
+## Delete
+When hovering the Employee card, there will be an icon in the shape of a trash can that will give the user the option of removing that employee from the project, once that icon gets clicked there will be a Remove Employee Confirmation Modal to make sure the User wants to remove the selected Employee.
 
 
